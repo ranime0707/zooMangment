@@ -1,6 +1,6 @@
 package tn.esprit.gestionzoo.entities;
 
-public abstract class Aquatic extends Animal { // ✅ Devient abstract (Instr. 28)
+public abstract class Aquatic extends Animal { 
     protected String habitat;
 
     public Aquatic() {}
