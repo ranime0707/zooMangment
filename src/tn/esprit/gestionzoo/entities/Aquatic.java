@@ -14,7 +14,6 @@ public abstract class Aquatic extends Animal { // ✅ Devient abstract (Instr. 2
         return "Aquatic{habitat='" + habitat + "'}";
     }
 
-    // ✅ Instruction 28 : méthode abstraite
     public abstract void swim();
 
     public String getHabitat() {
@@ -25,7 +24,6 @@ public abstract class Aquatic extends Animal { // ✅ Devient abstract (Instr. 2
         this.habitat = habitat;
     }
 
-    // ✅ Instruction 31 : equals()
     @Override
     public boolean equals(Object obj) {
         if (this == obj) return true;
