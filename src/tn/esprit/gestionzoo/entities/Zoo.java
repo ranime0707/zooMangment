@@ -24,7 +24,7 @@ public class Zoo {
         setName(name);
         this.city = city;
         this.nbAnimals = 0;
-        this.aquaticAnimals = new Aquatic[10]; // ✅ instruction 25
+        this.aquaticAnimals = new Aquatic[10];
         this.nbAquatics = 0;
     }
 
