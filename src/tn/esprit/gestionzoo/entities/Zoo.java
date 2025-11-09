@@ -17,7 +17,7 @@ public class Zoo {
     // Méthode pour ajouter un animal
     public void addAnimal(Animal animal) throws ZooFullException, InvalidAgeException {
         if (animal.getAge() < 0) {
-            throw new InvalidAgeException("Âge invalide pour l’animal : " + animal.getNom());
+            throw new InvalidAgeException("Âge invalide pour l’animal : " + animal.getName());
         }
 
         if (nbAnimaux >= capacite) {
